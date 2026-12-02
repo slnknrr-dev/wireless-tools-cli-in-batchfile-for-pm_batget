@@ -8,8 +8,10 @@ iwconfig for Windows: show wireless interfaces and join networks.
 | version | 0.1.0 |
 | category | net |
 | bin | `iwconfig` |
-| depends | [argp][] [bdb][] [ifname][] |
+| depends | [argp][] [ifname][] |
 | license | MIT |
+
+`iwconfig` shows wireless interfaces: ESSID, mode, frequency, access point, bit rate, signal. `iwconfig wlan0 essid name` joins a known network, `iwconfig wlan0 essid off` disconnects.
 
 A package of [banix](https://github.com/slnknrr-dev/banix-system-in-batchfile-for-sysadmin), a Unix-like userland for Windows written in batch.
 
@@ -21,12 +23,11 @@ batget install wireless-tools
 
 ## Status
 
-The code is being moved here from banix. No release yet.
+Works. The code follows the second banix calling convention; output and exit codes match the first version. Every command also comes as one `.bat` file in the release.
 
 ## License
 
 MIT, see [LICENSE.md](LICENSE.md). По-русски: [README_RU.md](README_RU.md).
 
 [argp]: https://github.com/slnknrr-dev/argp-lib-in-batchfile-for-pm_batget
-[bdb]: https://github.com/slnknrr-dev/bdb-lib-in-batchfile-for-pm_batget
 [ifname]: https://github.com/slnknrr-dev/ifname-lib-in-batchfile-for-pm_batget
