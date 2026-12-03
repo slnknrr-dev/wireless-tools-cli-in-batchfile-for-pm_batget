@@ -5,7 +5,7 @@ iwconfig for Windows: show wireless interfaces and join networks.
 | field | value |
 |---|---|
 | kind | cli |
-| version | 0.1.0 |
+| version | 0.1.1 |
 | category | net |
 | bin | `iwconfig` |
 | depends | [argp][] [ifname][] |

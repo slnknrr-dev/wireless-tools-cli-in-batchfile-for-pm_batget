@@ -5,7 +5,7 @@ iwconfig для Windows: беспроводные интерфейсы и под
 | field | value |
 |---|---|
 | kind | cli |
-| version | 0.1.0 |
+| version | 0.1.1 |
 | category | net |
 | bin | `iwconfig` |
 | depends | [argp][] [ifname][] |
